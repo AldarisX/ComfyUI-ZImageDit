@@ -14,7 +14,7 @@ class LoadZImageTurboQDiTCalibratedCompile:
                 "transformer_path": ("STRING", {"default": "quantized_models/zimage_turbo_transformer_qdit_calibrated.safetensors"}),
                 "text_encoder_path": ("STRING", {"default": "quantized_models/qwen_text_encoder_qdit_calibrated.safetensors"}),
                 "dtype": (["bfloat16", "float16"], {"default": "bfloat16"}),
-                "device": (["auto", "cuda", "cpu"], {"default": "auto"}),
+                "device": (["auto", "cuda", "cpu", "xpu"], {"default": "auto"}),
                 "enable_compile": ("BOOL", {"default": False}),
             }
         }

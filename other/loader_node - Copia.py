@@ -14,7 +14,7 @@ class LoadZImageTurboQDiTOffline:
                 "transformer_path": ("STRING", {"default": "quantized_models/zimage_turbo_transformer_qdit.safetensors"}),
                 "text_encoder_path": ("STRING", {"default": "quantized_models/qwen_text_encoder_qdit.safetensors"}),
                 "dtype": (["bfloat16", "float16"], {"default": "bfloat16"}),
-                "device": (["auto", "cuda", "cpu"], {"default": "auto"}),
+                "device": (["auto", "cuda", "cpu", "xpu"], {"default": "auto"}),
             }
         }
 

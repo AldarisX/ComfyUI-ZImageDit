@@ -45,7 +45,7 @@ class LoadZImageSDNQ:
                     "default": "Disty0/Z-Image-Turbo-SDNQ-uint4-svd-r32",
                     "tooltip": "Hugging Face model ID for the SDNQ-quantized Z-Image Turbo model"
                 }),
-                "device": (["auto", "cuda", "cpu"], {
+                "device": (["auto", "cuda", "cpu", "xpu"], {
                     "default": "auto",
                     "tooltip": "Device to load the model on. 'auto' selects CUDA if available, otherwise CPU"
                 }),
